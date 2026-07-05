@@ -1,0 +1,77 @@
+# ============================================================
+#   TITANIC WORKSHOP APP — FULL SETUP & RUN COMMANDS
+#   Run these in order, one by one
+# ============================================================
+
+
+# ── STEP 1: Make sure Python is installed ───────────────────
+python --version
+# Should show Python 3.8 or higher
+# If not installed: https://www.python.org/downloads/
+
+
+# ── STEP 2: Create a project folder ─────────────────────────
+mkdir titanic_workshop
+cd titanic_workshop
+
+
+# ── STEP 3: Copy your app file into this folder ─────────────
+# Paste/move titanic_app.py into the titanic_workshop folder
+
+
+# ── STEP 4: Create a virtual environment (recommended) ──────
+python -m venv venv
+
+
+# ── STEP 5: Activate the virtual environment ────────────────
+
+# On Windows:
+venv\Scripts\activate
+
+# On Mac / Linux:
+source venv/bin/activate
+
+# You should now see (venv) at the start of your terminal line
+
+
+# ── STEP 6: Install all required libraries ───────────────────
+pip install flask pandas numpy scikit-learn joblib requests
+
+
+# ── STEP 7: Run the app ──────────────────────────────────────
+python titanic_app.py
+
+
+# ── STEP 8: Open in your browser ─────────────────────────────
+# Go to:   http://localhost:5000
+# The app will auto-download the Titanic dataset and train
+# the model on first run (~10 seconds). Then the workshop
+# dashboard will load automatically.
+
+
+# ============================================================
+#   OPTIONAL: If you have your saved model from Colab
+# ============================================================
+# Place   titanic_model_bundle.zip   in the same folder
+# as titanic_app.py BEFORE running Step 7.
+# The app will load your trained model instead of retraining.
+
+
+# ============================================================
+#   TO STOP THE APP
+# ============================================================
+# Press   Ctrl + C   in the terminal
+
+
+# ============================================================
+#   TO RUN AGAIN NEXT TIME (skip Steps 1-6)
+# ============================================================
+cd titanic_workshop
+
+# Windows:
+venv\Scripts\activate
+
+# Mac/Linux:
+source venv/bin/activate
+
+python titanic_app.py
